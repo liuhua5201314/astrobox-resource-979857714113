@@ -1,0 +1,65 @@
+{
+  "item": {
+    "id": "979857714113",
+    "restype": "watchface",
+    "name": "米拉奇战记",
+    "description": "米拉奇战记（超级米拉奇）是自动出兵策略对战：每回合会获得金币，点击兵种消耗金币召唤，士兵出场后自动向前推进、自动交战，不用手动操控单位走位。\n核心是兵种克制：分轻甲、重甲体系，比如忍者克制轻甲新兵，老兵克制重甲单位；兵种还分一到四阶，高阶兵更强、花费更高。\n每回合结束还会产生经济收益，要平衡存钱和出兵。目标是突破敌军兵线，推掉对面水晶基地获胜。\n\n目前适配设备及固件如下：\n小米手环9，固件：3.1.35\n小米手环9pro，固件：3.1.190\n小米手环10，固件：3.1.33\n小米手环10pro，固件：3.101.043\n小米手环11，固件：4.100.179",
+    "preview": [
+      "media/65677.png",
+      "media/65680.png",
+      "media/65676.png",
+      "media/65678.png",
+      "media/65679.png",
+      "media/65683_1_1_1075918.jpg"
+    ],
+    "icon": "media/65686.jpg",
+    "cover": "media/65685.jpg",
+    "author": [
+      {
+        "name": "bandbbs_487470",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9": {
+      "version": "1.0.71",
+      "file_name": "downloads/超级米拉奇战记_v2.0_S11_小米手环9NFC_3.1.35.bin",
+      "versionCode": 65607
+    },
+    "xmb11": {
+      "version": "1.0.71",
+      "file_name": "downloads/超级米拉奇战记_v2.0_S11_小米手环11_4.100.179.bin",
+      "versionCode": 65607
+    },
+    "xmb11nfc": {
+      "version": "1.0.71",
+      "file_name": "downloads/超级米拉奇战记_v2.0_S11_小米手环11_4.100.179.bin",
+      "versionCode": 65607
+    },
+    "xmb10p": {
+      "version": "1.0.71",
+      "file_name": "downloads/超级米拉奇战记_v2.0_小米手环10Pro_3.101.043.bin",
+      "versionCode": 65607
+    },
+    "xmb10nfc": {
+      "version": "1.0.71",
+      "file_name": "downloads/超级米拉奇战记_v2.0_S11_小米手环10_3.1.33.bin",
+      "versionCode": 65607
+    },
+    "xmb10": {
+      "version": "1.0.71",
+      "file_name": "downloads/超级米拉奇战记_v2.0_S11_小米手环10_3.1.33.bin",
+      "versionCode": 65607
+    },
+    "xmb9p": {
+      "version": "1.0.71",
+      "file_name": "downloads/超级米拉奇战记_v2.0_S11_小米手环9Pro_3.1.190.bin",
+      "versionCode": 65607
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
